@@ -1,0 +1,17 @@
+# ::tok the boy wants to visit the city <ROOT>
+# ::node	1	boy	1-2
+# ::node	2	want-01	2-3
+# ::node	3	visit-01	4-5
+# ::node	4	city	6-7
+# ::root	2	want-01
+# ::edge	want-01	ARG0	boy	2	1	
+# ::edge	want-01	ARG1	visit-01	2	3	
+# ::edge	visit-01	ARG0	boy	3	1	
+# ::edge	visit-01	ARG1	city	3	4	
+# ::short	{1: 'b', 2: 'w', 3: 'v', 4: 'c'}	
+(w / want-01
+      :ARG0 (b / boy)
+      :ARG1 (v / visit-01
+            :ARG0 b
+            :ARG1 (c / city)))
+

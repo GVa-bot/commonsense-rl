@@ -1,0 +1,16 @@
+venv/
+logs/
+results/
+*__pycache__*
+wordvectors/
+*.pdf
+*.png
+*.txt
+*.svg
+*.csv
+amr/DATA/
+DATA/
+saved_models/
+AMR2.0/
+
+*/wandb/*
